@@ -1,0 +1,33 @@
+# Requirements for DataWarehouse ETL Project
+# Python 3.9+
+
+# Database Connection
+psycopg2-binary==2.9.9
+
+# Data Processing
+pandas==2.1.4
+numpy==1.26.2
+
+# Configuration Management
+python-dotenv==1.0.0
+
+# Logging and Monitoring
+colorlog==6.8.0
+
+# Date/Time Utilities
+python-dateutil==2.8.2
+
+# Excel Support (optional)
+openpyxl==3.1.2
+
+# Testing
+pytest==7.4.3
+pytest-cov==4.1.0
+
+# Code Quality
+flake8==6.1.0
+black==23.12.1
+
+# Documentation
+Sphinx==7.2.6
+sphinx-rtd-theme==2.0.0
